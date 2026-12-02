@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "MetacyclicGroupDeterminants.dvd_pow_two_mul_add_three_of_dvd_groupDet",
+    "MetacyclicGroupDeterminants.groupDet_ne_sign_mul_pow_two_mul_add_three",
+    "MetacyclicGroupDeterminants.not_isGroupDeterminant_pow_two_mul_add_three",
+    "MetacyclicGroupDeterminants.not_isGroupDeterminant_neg_pow_two_mul_add_three",
+    "MetacyclicGroupDeterminants.metacyclicGroupDeterminantMinimalPrimePowerExcluded_proved",
+    "MetacyclicGroupDeterminants.metacyclicGroupDeterminantDivisibilityThreshold_proved"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

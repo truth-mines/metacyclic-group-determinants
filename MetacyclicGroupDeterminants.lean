@@ -1,0 +1,8 @@
+module
+
+public import MetacyclicGroupDeterminants.ChallengeDefs
+public import MetacyclicGroupDeterminants.Defs
+public import MetacyclicGroupDeterminants.FrobeniusFactorization
+public import MetacyclicGroupDeterminants.NewtonTraceCongruence
+public import MetacyclicGroupDeterminants.WolstenholmeGaloisLog
+public import MetacyclicGroupDeterminants.MainTheorems

@@ -1,0 +1,64 @@
+{
+  "title": "Uniform-p Exclusion of +-p^(2p+3) from Integer Group Determinants of C_{p^2} rtimes C_p (Lean 4)",
+  "description": "Machine-checked Lean 4.35.0 proof resolving the Section 8 open question of Chatchawan Panraksa (arXiv:2611.38870, November 2026) uniformly for every prime p >= 5, together with the divisibility threshold of Theorem A(c) for every odd prime p. Proves that for G_p = C_{p^2} rtimes C_p, p | D_{G_p}(F) implies p^(2p+3) | D_{G_p}(F) for every odd prime p, and neither +p^(2p+3) nor -p^(2p+3) occurs as an integer group determinant of G_p for any prime p >= 5. Uses explicit partial Fourier Frobenius block-diagonalization over Q(zeta_{p^2}), Newton-recursion pairing, cyclic-orbit lift congruences modulo pi^p in Z[omega], Wolstenholme's theorem, and exact Kronecker CM-unit trace vanishing. Verified in Lean 4 using only the three standard axioms (propext, Classical.choice, Quot.sound) with no sorry and no native_decide.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "tomato414941"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "group determinant",
+    "metacyclic group",
+    "cyclotomic integers",
+    "Wolstenholme theorem",
+    "Kronecker theorem",
+    "Frobenius factorization",
+    "number theory"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://arxiv.org/abs/2611.38870",
+      "relation": "cites",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.48550/arXiv.2611.38870",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2610.15262",
+      "relation": "cites",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.48550/arXiv.2610.15262",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2609.21224",
+      "relation": "cites",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.48550/arXiv.2609.21224",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s11139-018-0092-x",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1090/S0002-9939-1991-1062831-1",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ]
+}
